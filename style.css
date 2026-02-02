@@ -1,0 +1,58 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fff4ec;
+  font-family: "Segoe UI", sans-serif;
+  color: #333;
+}
+
+.container {
+  max-width: 700px;
+  margin: auto;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.6rem;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.timer {
+  background: #ffe0d1;
+  padding: 25px;
+  border-radius: 18px;
+  margin-bottom: 35px;
+}
+
+.timer h2 {
+  margin-top: 0;
+}
+
+#time {
+  font-size: 1.6rem;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.notes h2 {
+  margin-bottom: 15px;
+}
+
+.notes p {
+  margin: 8px 0;
+}
+
+footer {
+  margin-top: 40px;
+  font-size: 0.9rem;
+  color: #999;
+}
